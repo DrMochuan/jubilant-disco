@@ -1,2 +1,14 @@
 # jubilant-disco
-A full-stack project combining STM32 FOC motor control with embedded AI fault detection
+
+\# 电机智能故障预警项目
+
+
+
+本项目于2026年5月14日正式启动。目标：实现一个基于STM32和AI的电机控制系统。
+
+
+
+\## 当前进度
+
+\- 第1周：环境搭建，让板载LED闪烁。
+
